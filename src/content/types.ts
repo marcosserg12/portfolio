@@ -1,7 +1,7 @@
 export type Locale = "pt" | "en";
 export type SectionId = "sobre" | "stack" | "experiencia" | "projetos" | "formacao" | "contato";
 export type PreviewId = "ecommerce" | "saas" | "ponto" | "faturamento" | "ia" | "chamados" | "nfce" | "atendimento" | "elite" | "unity" | "monitor" | "ahoraeagora" | "gerencial";
-export type ContactId = "email" | "whatsapp" | "linkedin" | "github" | "cv";
+export type ContactId = "email" | "whatsapp" | "linkedin" | "github" | "empresa" | "cv";
 
 export interface Dictionary {
   meta: { lang: string; title: string };

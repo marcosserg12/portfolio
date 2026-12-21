@@ -23,6 +23,7 @@ const paths = {
   sun: "M10 6.5a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7M10 2v1.5M10 16.5V18M2 10h1.5M16.5 10H18M4.3 4.3l1.1 1.1M14.6 14.6l1.1 1.1M4.3 15.7l1.1-1.1M14.6 5.4l1.1-1.1",
   moon: "M16.5 12.3A7 7 0 0 1 7.7 3.5a7 7 0 1 0 8.8 8.8z",
   linkedin: "M3.5 3.5h13v13h-13zM7 9v5M7 6.5v.1M10 14V9m0 2.5c0-1.5 1-2.5 2.2-2.5S14 10 14 11.5V14",
+  briefcase: "M2.5 6.5h15v10h-15zM7.5 6.5v-2h5v2M2.5 11h15",
 } as const;
 
 export type IconName = keyof typeof paths | "whatsapp" | "github";

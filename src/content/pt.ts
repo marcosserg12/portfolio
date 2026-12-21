@@ -153,6 +153,7 @@ export const pt: Dictionary = {
       { id: "whatsapp", label: "WhatsApp", value: "Conversar no WhatsApp", href: "https://wa.me/5561982616352?text=Ol%C3%A1%2C%20Marcos!" },
       { id: "linkedin", label: "LinkedIn", value: "/in/marcos-sergio", href: "https://www.linkedin.com/in/marcos-sergio-jord%C3%A3o-de-sousa-8b6864180" },
       { id: "github", label: "GitHub", value: "github.com/marcosserg12", href: "https://github.com/marcosserg12" },
+      { id: "empresa", label: "Empresa", value: "MS Soluções Digitais", href: "https://mswebsolutions.site/" },
       { id: "cv", label: "Currículo", value: "Baixar o CV em PDF", href: CV },
     ],
   },

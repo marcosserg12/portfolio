@@ -50,6 +50,7 @@ describe("dictionaries", () => {
       expect(byId.whatsapp.href).toMatch(/^https:\/\/wa\.me\/5561982616352/);
       expect(byId.linkedin.href).toMatch(/^https:\/\/www\.linkedin\.com\/in\//);
       expect(byId.github.href).toBe("https://github.com/marcosserg12");
+      expect(byId.empresa.href).toBe("https://mswebsolutions.site/");
       const visible = strings(d).filter((s) => !s.startsWith("http") && !s.startsWith("mailto:"));
       expect(visible.join(" ")).not.toMatch(/98261|6352/);
     }

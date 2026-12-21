@@ -7,7 +7,7 @@ import type { ContactId } from "@/content/types";
 import { useI18n } from "@/lib/i18n";
 import { scrollToId } from "@/lib/scroll";
 
-const ICONS: Record<ContactId, IconName> = { whatsapp: "whatsapp", email: "mail", linkedin: "linkedin", github: "github", cv: "download" };
+const ICONS: Record<ContactId, IconName> = { whatsapp: "whatsapp", email: "mail", linkedin: "linkedin", github: "github", empresa: "briefcase", cv: "download" };
 
 /** The last widget on the desktop: who, how to reach him, back to the top, and the small print. */
 export function Footer() {
@@ -52,7 +52,7 @@ export function Footer() {
                 );
               })}
             </ul>
-            <a href="#top" onClick={toTop} className="flex h-10 items-center justify-center gap-2 rounded-full bg-ink px-4 text-[14px] font-medium text-panel transition-colors hover:bg-accent hover:text-white">
+            <a href="#top" onClick={toTop} className="flex h-10 shrink-0 items-center justify-center gap-2 whitespace-nowrap rounded-full bg-ink px-4 text-[14px] font-medium text-panel transition-colors hover:bg-accent hover:text-white">
               {t.footer.backToTop}
               <Icon name="arrow-up-right" size={15} className="-rotate-45" />
             </a>
