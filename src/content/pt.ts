@@ -49,7 +49,7 @@ export const pt: Dictionary = {
     stats: [
       { value: 6, suffix: "+", label: "anos desenvolvendo para web, desde 2020" },
       { value: 4, label: "instituições públicas e privadas" },
-      { value: 12, label: "sistemas e sites construídos" },
+      { value: 13, label: "sistemas e sites construídos" },
     ],
   },
   stack: {
@@ -108,7 +108,7 @@ export const pt: Dictionary = {
   },
   projects: {
     title: "Projetos",
-    intro: "Doze projetos que construí, do e-commerce e do faturamento hospitalar a um site de saúde pública e ao monitoramento do servidor.",
+    intro: "Treze projetos que construí, do e-commerce e do faturamento hospitalar a um site de saúde pública e ao monitoramento do servidor.",
     previewLabel: "Ilustração da interface:",
     shotLabel: "Tela",
     viewCode: "Ver código no GitHub",
@@ -121,12 +121,13 @@ export const pt: Dictionary = {
       { id: "saas", title: "Lojas prontas (SaaS)", description: "Plataforma SaaS de lojas virtuais: o lojista escolhe um template, personaliza a loja e vende no próprio domínio, com PIX, boleto e cartão.", kind: "SaaS", domain: "Multi-cliente", tags: ["Laravel", "Next.js", "MySQL"], shots: ["/img/projetos/msshops-home.webp"] },
       { id: "ponto", title: "Ponto eletrônico", description: "Registro de jornada com reconhecimento facial e cerca geográfica, atestados, férias e folgas, e a linha do tempo do dia da equipe.", kind: "Sistema web", domain: "RH", tags: ["Laravel", "ReactJS", "MySQL"], shots: ["/img/projetos/ponto-painel.webp"] },
       { id: "faturamento", title: "Faturamento hospitalar", description: "Faturamento de internações e exames no padrão TISS: convênios, glosas, recebimentos e painel gerencial.", kind: "Sistema web", domain: "Saúde", tags: ["PHP", "MySQL", "JavaScript"], shots: ["/img/projetos/faturamento-painel.webp", "/img/projetos/faturamento-convenios.webp"] },
+      { id: "gerencial", title: "Gerencial Ibranutro", description: "Painel de gestão da nutrição clínica que a Ibranutro usa nos hospitais que atende: estado nutricional dos pacientes, indicadores com metas, monitoramento das evoluções médicas e acompanhamento depois da alta.", kind: "Sistema web", domain: "Nutrição hospitalar", tags: ["PHP", "ReactJS", "MySQL"], shots: ["/img/projetos/gerencial-inicio.webp", "/img/projetos/gerencial-graficos.webp", "/img/projetos/gerencial-estado-nutricional.webp", "/img/projetos/gerencial-evolucoes.webp"] },
       { id: "ahoraeagora", title: "A Hora É Agora", description: "Site do projeto da Fiocruz/ENSP que distribui de graça o autoteste de HIV em cinco capitais: o kit chega pelos Correios ou é retirado em armários digitais e nas unidades de saúde, com consulta e cancelamento do pedido pelo site.", kind: "Site institucional", domain: "Saúde pública", tags: ["WordPress", "Elementor", "PHP"], site: "https://ahoraeagora.org/", shots: ["/img/projetos/ahoraeagora-home.webp", "/img/projetos/ahoraeagora-formas.webp"] },
       { id: "ia", title: "Atendimento com IA", description: "Respostas automáticas para clínica no WhatsApp, com agendamento orquestrado no N8N.", kind: "Automação", domain: "Saúde", tags: ["N8N", "IA", "Webhooks"] },
       { id: "chamados", title: "Central de chamados", description: "Help desk multiempresa com Kanban, chat em tempo real, triagem por IA e avisos no WhatsApp.", kind: "Sistema web", domain: "Suporte", tags: ["Laravel", "ReactJS", "IA"], repo: "https://github.com/marcosserg12/sistema_chamados", shots: ["/img/projetos/chamados-ia.webp", "/img/projetos/chamados-dashboard.webp", "/img/projetos/chamados-kanban.webp"] },
       { id: "nfce", title: "PDV com NFC-e", description: "Vendas de balcão de uma lanchonete com nota fiscal emitida direto na Sefaz-DF: XML assinado com certificado A1, QR Code e DANFE em PDF.", kind: "Sistema web", domain: "Fiscal", tags: ["Python", "FastAPI", "MySQL"], repo: "https://github.com/marcosserg12/nananotas", shots: ["/img/projetos/nana-orcamento.webp", "/img/projetos/nana-notas.webp"] },
-      { id: "atendimento", title: "Atendimento hospitalar", description: "Registro de exames de bioimpedância e dinamometria por hospital, com dashboards de produtividade e de status do faturamento.", kind: "Sistema web", domain: "Saúde", tags: ["PHP", "MySQL", "JavaScript"], shots: ["/img/projetos/atendimento-dashboard.webp", "/img/projetos/atendimento-cadastro.webp"] },
-      { id: "elite", title: "ERP de serviços", description: "Ordens de serviço, orçamentos, contas a pagar e a receber, fluxo de caixa e notas fiscais para uma empresa de engenharia.", kind: "Sistema web", domain: "Financeiro", tags: ["Laravel", "ReactJS", "TypeScript"], shots: ["/img/projetos/elite-ordens.webp"] },
+      { id: "atendimento", title: "Atendimento hospitalar", description: "Exames de bioimpedância e dinamometria na internação e no ambulatório: prazo de cada exame por paciente, laudo com PDF e aferições, e painel de produtividade, cobrança e faturado contra recebido.", kind: "Sistema web", domain: "Saúde", tags: ["Laravel", "ReactJS", "MySQL"], shots: ["/img/projetos/atendimento-pacientes.webp", "/img/projetos/atendimento-painel.webp", "/img/projetos/atendimento-ficha.webp"] },
+      { id: "elite", title: "ERP de serviços", description: "Ordens de serviço, orçamentos, notas fiscais e contas a pagar e a receber de uma empresa de engenharia, com fila de cobrança que monta a mensagem do WhatsApp e previsão do caixa para 90 dias.", kind: "Sistema web", domain: "Financeiro", tags: ["Laravel", "ReactJS", "TypeScript"], shots: ["/img/projetos/elite-painel.webp", "/img/projetos/elite-cobranca.webp", "/img/projetos/elite-ordens.webp"] },
       { id: "unity", title: "Unity Girl Style", description: "Loja de moda feminina com vitrine, catálogo com filtros, carrinho, checkout e painel administrativo. Deu origem à plataforma MS Shops.", kind: "E-commerce", domain: "Moda", tags: ["Laravel", "Next.js", "MySQL"], repo: "https://github.com/marcosserg12/unity_style_girl", shots: ["/img/projetos/unity-home.webp", "/img/projetos/unity-catalogo.webp"] },
       { id: "monitor", title: "Monitor de servidor", description: "Painel da minha VPS: CPU, memória, disco, sites no ar, ataques bloqueados e backups, com correção automática de serviços, alertas por e-mail e diagnóstico com Claude.", kind: "Ferramenta interna", domain: "Infraestrutura", tags: ["Linux", "Docker", "Netdata"], shots: ["/img/projetos/monitor-visao.webp", "/img/projetos/monitor-desempenho.webp"] },
     ],

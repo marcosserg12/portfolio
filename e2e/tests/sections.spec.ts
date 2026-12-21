@@ -64,9 +64,9 @@ test("A Hora É Agora shows its screenshots and links to the live site", async (
   await expect(home.projects.liveSiteLink).toHaveAttribute("target", "_blank");
 });
 
-test("projects list twelve entries and the panel follows the active one", async ({ home }) => {
+test("projects list thirteen entries and the panel follows the active one", async ({ home }) => {
   await home.open(DESKTOP);
-  await expect(home.projects.rows).toHaveCount(12);
+  await expect(home.projects.rows).toHaveCount(13);
   await expect(home.projects.row(0).getByRole("heading", { level: 3 })).toContainText("DDM E-commerce");
   await home.projects.show(2);
   await expect(home.projects.activePanel).toHaveCount(1);

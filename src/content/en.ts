@@ -49,7 +49,7 @@ export const en: Dictionary = {
     stats: [
       { value: 6, suffix: "+", label: "years building for the web, since 2020" },
       { value: 4, label: "public and private institutions" },
-      { value: 12, label: "systems and sites built" },
+      { value: 13, label: "systems and sites built" },
     ],
   },
   stack: {
@@ -108,7 +108,7 @@ export const en: Dictionary = {
   },
   projects: {
     title: "Projects",
-    intro: "Twelve projects I built, from e-commerce and hospital billing to a public health website and server monitoring.",
+    intro: "Thirteen projects I built, from e-commerce and hospital billing to a public health website and server monitoring.",
     previewLabel: "Interface illustration:",
     shotLabel: "Screen",
     viewCode: "View code on GitHub",
@@ -121,12 +121,13 @@ export const en: Dictionary = {
       { id: "saas", title: "Ready-made stores (SaaS)", description: "A SaaS platform for online stores: merchants pick a template, customise the store and sell on their own domain with PIX, boleto and card payments.", kind: "SaaS", domain: "Multi-tenant", tags: ["Laravel", "Next.js", "MySQL"], shots: ["/img/projetos/msshops-home.webp"] },
       { id: "ponto", title: "Time clock", description: "Work-hour tracking with face recognition and geofencing, sick notes, holidays and days off, plus the team's timeline for the day.", kind: "Web app", domain: "HR", tags: ["Laravel", "ReactJS", "MySQL"], shots: ["/img/projetos/ponto-painel.webp"] },
       { id: "faturamento", title: "Hospital billing", description: "Billing for hospital stays and exams under the TISS standard: health plans, claim denials, payments and a management dashboard.", kind: "Web app", domain: "Healthcare", tags: ["PHP", "MySQL", "JavaScript"], shots: ["/img/projetos/faturamento-painel.webp", "/img/projetos/faturamento-convenios.webp"] },
+      { id: "gerencial", title: "Ibranutro management panel", description: "Clinical nutrition management panel that Ibranutro uses in the hospitals it serves: patients' nutritional status, indicators against targets, monitoring of medical progress notes and follow-up after discharge.", kind: "Web app", domain: "Hospital nutrition", tags: ["PHP", "ReactJS", "MySQL"], shots: ["/img/projetos/gerencial-inicio.webp", "/img/projetos/gerencial-graficos.webp", "/img/projetos/gerencial-estado-nutricional.webp", "/img/projetos/gerencial-evolucoes.webp"] },
       { id: "ahoraeagora", title: "A Hora É Agora", description: "Website for the Fiocruz/ENSP project that hands out free HIV self-tests in five Brazilian state capitals: the kit arrives by mail or is picked up from digital lockers and health units, with order tracking and cancellation on the site.", kind: "Institutional website", domain: "Public health", tags: ["WordPress", "Elementor", "PHP"], site: "https://ahoraeagora.org/", shots: ["/img/projetos/ahoraeagora-home.webp", "/img/projetos/ahoraeagora-formas.webp"] },
       { id: "ia", title: "AI customer service", description: "Automatic WhatsApp replies for a clinic, with scheduling orchestrated in N8N.", kind: "Automation", domain: "Healthcare", tags: ["N8N", "AI", "Webhooks"] },
       { id: "chamados", title: "Help desk", description: "Multi-company help desk with a Kanban board, real-time chat, AI triage and WhatsApp alerts.", kind: "Web app", domain: "Support", tags: ["Laravel", "ReactJS", "AI"], repo: "https://github.com/marcosserg12/sistema_chamados", shots: ["/img/projetos/chamados-ia.webp", "/img/projetos/chamados-dashboard.webp", "/img/projetos/chamados-kanban.webp"] },
       { id: "nfce", title: "POS with e-invoicing", description: "Counter sales for a snack bar, with tax invoices (NFC-e) sent straight to the Federal District tax authority: XML signed with an A1 certificate, QR code and PDF receipt.", kind: "Web app", domain: "Tax", tags: ["Python", "FastAPI", "MySQL"], repo: "https://github.com/marcosserg12/nananotas", shots: ["/img/projetos/nana-orcamento.webp", "/img/projetos/nana-notas.webp"] },
-      { id: "atendimento", title: "Hospital exams log", description: "Logs bioimpedance and dynamometry exams per hospital, with productivity and billing-status dashboards.", kind: "Web app", domain: "Healthcare", tags: ["PHP", "MySQL", "JavaScript"], shots: ["/img/projetos/atendimento-dashboard.webp", "/img/projetos/atendimento-cadastro.webp"] },
-      { id: "elite", title: "Services ERP", description: "Service orders, quotes, payables and receivables, cash flow and invoices for an engineering firm.", kind: "Web app", domain: "Finance", tags: ["Laravel", "ReactJS", "TypeScript"], shots: ["/img/projetos/elite-ordens.webp"] },
+      { id: "atendimento", title: "Hospital exams log", description: "Bioimpedance and dynamometry exams for inpatients and outpatients: each patient's exam deadlines, reports with PDF and readings, and a dashboard for productivity, billing and billed versus received.", kind: "Web app", domain: "Healthcare", tags: ["Laravel", "ReactJS", "MySQL"], shots: ["/img/projetos/atendimento-pacientes.webp", "/img/projetos/atendimento-painel.webp", "/img/projetos/atendimento-ficha.webp"] },
+      { id: "elite", title: "Services ERP", description: "Service orders, quotes, invoices, payables and receivables for an engineering firm, with a collections queue that drafts the WhatsApp message and a 90-day cash forecast.", kind: "Web app", domain: "Finance", tags: ["Laravel", "ReactJS", "TypeScript"], shots: ["/img/projetos/elite-painel.webp", "/img/projetos/elite-cobranca.webp", "/img/projetos/elite-ordens.webp"] },
       { id: "unity", title: "Unity Girl Style", description: "Women's fashion store with storefront, filterable catalog, cart, checkout and admin panel. The project that grew into the MS Shops platform.", kind: "E-commerce", domain: "Fashion", tags: ["Laravel", "Next.js", "MySQL"], repo: "https://github.com/marcosserg12/unity_style_girl", shots: ["/img/projetos/unity-home.webp", "/img/projetos/unity-catalogo.webp"] },
       { id: "monitor", title: "Server monitor", description: "Dashboard for my VPS: CPU, memory, disk, sites up, blocked attacks and backups, with automatic service recovery, e-mail alerts and Claude-powered diagnostics.", kind: "Internal tool", domain: "Infrastructure", tags: ["Linux", "Docker", "Netdata"], shots: ["/img/projetos/monitor-visao.webp", "/img/projetos/monitor-desempenho.webp"] },
     ],
